@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Booking Room - เข้าสู่ระบบ</title>
+<link rel="stylesheet" href="assets/style.css" />
+</head>
+<body class="auth-body">
+<div class="auth-container">
+<div class="auth-card">
+<div class="shop-logo">RoomBooking</div>
+
+<div class="auth-tabs">
+<button id="loginTab" class="auth-tab active">เข้าสู่ระบบ</button>
+<button id="registerTab" class="auth-tab">สมัครสมาชิก</button>
+</div>
+
+<!-- Login Form -->
+<form id="loginForm" class="auth-form active">
+<h2>เข้าสู่ระบบ</h2>
+<p class="helper-text center">เข้าสู่ระบบเพื่อจองห้องพักของคุณ</p>
+<div class="form-group">
+<label for="loginEmail">อีเมล</label>
+<input type="email" id="loginEmail" placeholder="you@example.com" required />
+</div>
+<div class="form-group">
+<label for="loginPassword">รหัสผ่าน</label>
+<input type="password" id="loginPassword" placeholder="••••••••" required />
+</div>
+<div class="form-inline">
+<label>
+<input type="checkbox" id="rememberMe" /> จดจำฉันในครั้งถัดไป
+</label>
+</div>
+<button type="submit" class="btn btn-primary full">เข้าสู่ระบบ</button>
+<div class="auth-links">
+<span>ยังไม่มีบัญชี?</span>
+<a href="#" id="goRegisterLink">สมัครสมาชิก</a>
+<a href="reset.html" class="link-right">ลืมรหัสผ่าน?</a>
+</div>
+</form>
+
+<!-- Register Form -->
+<form id="registerForm" class="auth-form">
+<h2>สมัครสมาชิก</h2>
+<p class="helper-text center">สร้างบัญชีเพื่อเริ่มจองห้องพัก</p>
+<div class="form-group">
+<label for="regUsername">ชื่อผู้ใช้</label>
+<input type="text" id="regUsername" placeholder="ชื่อที่จะแสดงในระบบ" required />
+</div>
+<div class="form-group">
+<label for="regEmail">อีเมล</label>
+<input type="email" id="regEmail" placeholder="you@example.com" required />
+</div>
+<div class="form-group">
+<label for="regPassword">รหัสผ่าน</label>
+<input type="password" id="regPassword" required />
+</div>
+<div class="form-group">
+<label for="regConfirmPassword">ยืนยันรหัสผ่าน</label>
+<input type="password" id="regConfirmPassword" required />
+</div>
+<button type="submit" class="btn btn-secondary full">สมัครสมาชิก</button>
+<p class="helper-text center">
+มีบัญชีอยู่แล้ว?
+<a href="#" id="goLoginLink">กลับไปหน้าเข้าสู่ระบบ</a>
+</p>
+</form>
+</div>
+</div>
+
+<script src="assets/app.js"></script>
+</body>
+</html>

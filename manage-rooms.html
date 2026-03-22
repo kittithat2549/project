@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>จัดการห้องพัก</title>
+<link rel="stylesheet" href="assets/style.css" />
+</head>
+<body>
+<header class="main-header">
+<div class="logo">RoomBooking</div>
+<nav class="nav">
+<a href="rooms.html" class="nav-link">กลับไปหน้าเลือกห้อง</a>
+<button id="logoutBtn" class="btn btn-outline">ออกจากระบบ</button>
+</nav>
+</header>
+
+<main class="container">
+<section class="panel">
+<h2>เพิ่ม / แก้ไขห้องพัก</h2>
+<form id="roomForm">
+<input type="hidden" id="roomId" />
+<div class="form-row">
+<div class="form-group">
+<label for="roomNumber">เลขห้อง</label>
+<input type="text" id="roomNumber" required />
+</div>
+<div class="form-group">
+<label for="roomType">ประเภทห้อง</label>
+<input type="text" id="roomType" placeholder="Standard, Deluxe, Suite" required />
+</div>
+</div>
+<div class="form-row">
+<div class="form-group">
+<label for="roomPrice">ราคา/คืน (บาท)</label>
+<input type="number" min="0" step="0.01" id="roomPrice" required />
+</div>
+<div class="form-group">
+<label for="roomImage">เลือกรูปภาพห้อง (อัปโหลดจากเครื่อง)</label>
+<input type="file" id="roomImage" accept="image/*" />
+</div>
+</div>
+<div class="form-group">
+<label for="roomDescription">รายละเอียด</label>
+<textarea id="roomDescription" rows="3" placeholder="เช่น เตียงเดี่ยว แอร์ ทีวี เครื่องทำน้ำอุ่น ฯลฯ"></textarea>
+</div>
+<div class="form-actions">
+<button type="submit" class="btn btn-primary">บันทึกห้อง</button>
+<button type="reset" id="cancelRoomEdit" class="btn btn-outline">ยกเลิก</button>
+</div>
+</form>
+</section>
+
+<section class="panel">
+<h2>รายการห้องพัก (แก้ไข / ลบ)</h2>
+<div id="manageRoomGrid" class="product-grid"></div>
+</section>
+</main>
+
+<footer class="main-footer">
+<p>RoomBooking &copy; 2024</p>
+</footer>
+
+<script src="assets/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>เลือกห้องพัก</title>
+<link rel="stylesheet" href="assets/style.css" />
+</head>
+<body>
+<header class="main-header">
+<div class="logo">RoomBooking</div>
+<nav class="nav">
+<span id="welcomeUser">สวัสดี, ผู้ใช้</span>
+<a href="manage-rooms.html" class="nav-link">จัดการห้องพัก</a>
+<button id="logoutBtn" class="btn btn-outline">ออกจากระบบ</button>
+</nav>
+</header>
+
+<main class="container">
+<section class="panel">
+<div class="panel-header">
+<div>
+<h2>ห้องพักทั้งหมด</h2>
+<p class="helper-text">เลือกห้องที่ต้องการ แล้วกำหนดวันเช็คอิน/เช็คเอาท์</p>
+</div>
+<div class="search-group">
+<input type="text" id="searchRoomInput" placeholder="ค้นหาจากประเภทห้อง หรือเลขห้อง" />
+<button id="searchRoomBtn" class="btn btn-primary">ค้นหา</button>
+</div>
+</div>
+
+<div id="roomGrid" class="product-grid"></div>
+</section>
+</main>
+
+<!-- Popup เลือกวันที่สำหรับจองห้อง -->
+<div id="bookingModal" style="display:none; position:fixed; inset:0; background:rgba(0,0,0,0.4); display:flex; align-items:center; justify-content:center;">
+<div style="background:#fff; padding:16px 20px; border-radius:12px; width:320px; max-width:90%; box-shadow:0 8px 25px rgba(15,23,42,0.3);">
+<h3 style="margin-bottom:8px;">เลือกวันเข้าพัก</h3>
+<p class="helper-text" id="selectedRoomText" style="margin-bottom:8px;"></p>
+<div class="form-group">
+<label for="checkInDate">เช็คอิน</label>
+<input type="date" id="checkInDate" style="width:100%;" />
+</div>
+<div class="form-group">
+<label for="checkOutDate">เช็คเอาท์</label>
+<input type="date" id="checkOutDate" style="width:100%;" />
+</div>
+<div style="display:flex; gap:8px; margin-top:10px;">
+<button id="confirmBookingBtn" class="btn btn-primary" style="flex:1;">ยืนยัน</button>
+<button id="cancelBookingBtn" class="btn btn-outline" style="flex:1;">ยกเลิก</button>
+</div>
+</div>
+</div>
+
+<footer class="main-footer">
+<p>RoomBooking &copy; 2024</p>
+</footer>
+
+<script src="assets/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Booking Room - รีเซ็ตรหัสผ่าน</title>
+<link rel="stylesheet" href="assets/style.css" />
+</head>
+<body class="auth-body">
+<div class="auth-container">
+<div class="auth-card">
+<div class="shop-logo">RoomBooking</div>
+<h2>รีเซ็ตรหัสผ่าน</h2>
+<p class="helper-text center">
+ใส่อีเมลที่ลงทะเบียนไว้และรหัสผ่านใหม่ จากนั้นระบบจะอัปเดตและพากลับไปหน้าเข้าสู่ระบบ
+</p>
+
+<form id="resetForm" class="auth-form active">
+<div class="form-group">
+<label for="resetEmail">อีเมลที่ใช้สมัคร</label>
+<input type="email" id="resetEmail" placeholder="you@example.com" required />
+</div>
+<div class="form-group">
+<label for="resetPassword">รหัสผ่านใหม่</label>
+<input type="password" id="resetPassword" required />
+</div>
+<div class="form-group">
+<label for="resetConfirmPassword">ยืนยันรหัสผ่านใหม่</label>
+<input type="password" id="resetConfirmPassword" required />
+</div>
+<button type="submit" class="btn btn-primary full">รีเซ็ต</button>
+<p class="helper-text center">
+<a href="index.html">ย้อนกลับไปหน้าเข้าสู่ระบบ</a>
+</p>
+</form>
+</div>
+</div>
+
+<script src="assets/app.js"></script>
+</body>
+</html>

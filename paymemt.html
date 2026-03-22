@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Booking Room - ชำระเงิน</title>
+<link rel="stylesheet" href="assets/style.css" />
+</head>
+<body class="auth-body">
+<div class="auth-container">
+<div class="auth-card">
+<div class="shop-logo">RoomBooking</div>
+<h2>ชำระเงินค่าจองห้องพัก</h2>
+<p class="helper-text center" id="paymentSummary">
+<!-- JS จะใส่รายละเอียดห้อง + ยอดเงินที่ต้องชำระ -->
+</p>
+
+<form id="paymentForm" class="auth-form active">
+<div class="form-group">
+<label>เลือกวิธีชำระเงิน</label>
+<select id="paymentMethod" required>
+<option value="qr">ชำระผ่าน QR Code</option>
+<option value="credit">ชำระผ่านบัตรเครดิต</option>
+</select>
+</div>
+
+<div id="qrSection" class="payment-section">
+<p class="helper-text center">สแกน QR Code ตัวอย่างด้านล่าง (จำลอง)</p>
+<img src="https://via.placeholder.com/250x250?text=QR+Code" alt="QR Code" style="display:block;margin:0 auto 12px;" />
+</div>
+
+<div id="creditSection" class="payment-section" style="display:none;">
+<div class="form-group">
+<label for="cardNumber">เลขบัตรเครดิต</label>
+<input type="text" id="cardNumber" placeholder="1111 2222 3333 4444" />
+</div>
+<div class="form-row">
+<div class="form-group">
+<label for="cardExp">วันหมดอายุ</label>
+<input type="text" id="cardExp" placeholder="MM/YY" />
+</div>
+<div class="form-group">
+<label for="cardCvv">CVV</label>
+<input type="text" id="cardCvv" placeholder="123" />
+</div>
+</div>
+</div>
+
+<button type="submit" class="btn btn-primary full">ยืนยันการชำระเงิน</button>
+<p class="helper-text center">
+<a href="rooms.html">ย้อนกลับไปหน้าเลือกห้อง</a>
+</p>
+</form>
+</div>
+</div>
+
+<script src="assets/app.js"></script>
+</body>
+</html>

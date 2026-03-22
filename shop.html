@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Mini Shop - หน้าเว็บขายของ</title>
+    <link rel="stylesheet" href="assets/style.css" />
+</head>
+<body>
+    <header class="main-header">
+        <div class="logo">MiniShop</div>
+        <nav class="nav">
+            <span id="welcomeUser">สวัสดี, ผู้ใช้</span>
+            <a href="index.html" class="nav-link">หน้าเข้าสู่ระบบ</a>
+            <button id="logoutBtn" class="btn btn-outline">ออกจากระบบ</button>
+        </nav>
+    </header>
+
+    <main class="container">
+        <section class="panel">
+            <div class="panel-header">
+                <h2>สินค้าในร้าน</h2>
+                <div class="search-group">
+                    <input type="text" id="searchProductInput" placeholder="ค้นหาสินค้า..." />
+                    <button id="searchProductBtn" class="btn btn-primary">ค้นหา</button>
+                </div>
+            </div>
+
+            <div id="productGrid" class="product-grid">
+                <!-- ใส่การ์ดสินค้าด้วย JS -->
+            </div>
+        </section>
+
+        <section class="panel">
+            <h2 id="productFormTitle">เพิ่ม / แก้ไขสินค้า</h2>
+            <form id="productForm">
+                <input type="hidden" id="productId" />
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="productName">ชื่อสินค้า</label>
+                        <input type="text" id="productName" required />
+                    </div>
+                    <div class="form-group">
+                        <label for="productPrice">ราคา (บาท)</label>
+                        <input type="number" min="0" step="0.01" id="productPrice" required />
+                    </div>
+                </div>
+                <div class="form-group">
+                    <label for="productImage">ลิงก์รูปภาพสินค้า (URL)</label>
+                    <input type="text" id="productImage" placeholder="เช่น https://...jpg" />
+                </div>
+                <div class="form-group">
+                    <label for="productDescription">รายละเอียดสินค้า</label>
+                    <textarea id="productDescription" rows="3"></textarea>
+                </div>
+                <div class="form-actions">
+                    <button type="submit" class="btn btn-primary">บันทึกสินค้า</button>
+                    <button type="reset" id="cancelProductEdit" class="btn btn-outline">ยกเลิก</button>
+                </div>
+            </form>
+        </section>
+    </main>
+
+    <footer class="main-footer">
+        <p>MiniShop &copy; 2024</p>
+    </footer>
+
+    <script src="assets/app.js"></script>
+</body>
+</html>
